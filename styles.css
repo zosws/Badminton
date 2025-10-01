@@ -1,0 +1,50 @@
+.top {
+    text-align: center;
+    border-style: solid;
+}
+
+.menu {
+    text-align: center;
+    border-style: solid;
+}
+
+.intro {
+    text-align: center;
+    border-style: solid;
+}
+
+.content1 {
+    text-align: center;
+    border-style: solid;
+}
+
+.side {
+    text-align: center;
+    border-style: solid;
+    float: left;
+    width: 450px;
+    height: 298px;
+}
+
+.bottom {
+    text-align: center;
+    border-style: solid;
+    clear: left;
+}
+
+.text {
+    text-indent: 10px;
+    text-align: justify;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+section {
+    float: left;
+    width: 60%;
+}
+
+div {
+    margin-left: 20%;
+    margin-right: 20%;
+}
